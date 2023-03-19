@@ -6,8 +6,8 @@ The training process for Stable Diffusion consists of multiple steps, and even i
 
 For simple trainings, lots of those will be of low importance, but as you push further the limits, you'll want to understand each of the following principles :
 
-* [Defining a concept]()
-* [Making a dataset]()
-* [Choosing a training method]()
-* [Monitoring the training]()
-* [Evaluating the results]()
+* 1. Defining a concept
+* 2. Making a dataset
+* 3. Choosing a training method
+* 4. Monitoring the training
+* 5. Evaluating the results
