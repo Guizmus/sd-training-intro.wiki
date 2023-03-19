@@ -1,6 +1,6 @@
 Welcome to the StableDiffusion-IntroToTraining wiki!
 
-In this guide, every ==highlighted word== is defined in the [Terminology page](#terminology) and in the tooltip when you hover it.
+In this guide, every ==highlighted word== is defined in the [Terminology page](/Guizmus/StableDiffusion-IntroToTraining/wiki/Terminology) and in the tooltip when you hover it.
 
 The training process for Stable Diffusion consists of multiple steps, and even if the method you choose may change, the concepts you'll encounter will remain the same.
 
